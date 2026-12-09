@@ -61,7 +61,7 @@
   "operatingSystem": "macOS, Windows, Linux, Raspberry Pi, Docker",
   "url": "https://tallyarbiter.com/",
   "downloadUrl": "https://github.com/josephdadams/TallyArbiter/releases/latest",
-  "softwareVersion": "3.3.0",
+  "softwareVersion": "3.5.0",
   "license": "https://opensource.org/licenses/MIT",
   "description": "A camera tally light system that listens to and aggregates tally data from multiple video switchers and protocols, arbitrates Preview and Program states, and drives a wide range of tally output devices.",
   "author": { "@type": "Person", "name": "Joseph Adams", "url": "https://techministry.blog" },
@@ -160,7 +160,7 @@
 
       <div>
         <a class="version-pill" href="https://github.com/josephdadams/TallyArbiter/releases/latest">
-          <b>v3.3</b>
+          <b>v3.5</b>
           <span>Desktop app, Docker and npm builds &rarr;</span>
         </a>
 
@@ -330,7 +330,7 @@
         </g>
         <g>
           <rect class="f-box" x="8" y="340" width="212" height="72" rx="10" stroke-dasharray="5 5"/>
-          <text class="f-label" x="28" y="368" font-size="15">&hellip;and 21 more</text>
+          <text class="f-label" x="28" y="368" font-size="15">&hellip;and 23 more</text>
           <text class="f-sub"   x="28" y="390" font-size="12.5">Unlimited sources, mixed freely</text>
         </g>
 
@@ -602,7 +602,7 @@
 
     <header class="section-head">
       <span class="eyebrow">Supported gear</span>
-      <h2>Twenty-four source types, and counting</h2>
+      <h2>Twenty-six source types, and counting</h2>
       <p>
         If your switcher speaks TSL UMD 3.1 or 5.0, it already works &mdash; even if
         it isn't named here. New source types arrive regularly, often because
@@ -635,10 +635,11 @@
       </div>
 
       <div class="system reveal">
-        <h3>Analog Way <span>1 type</span></h3>
+        <h3>Analog Way <span>2 types</span></h3>
         <ul>
           <li>Livecore &mdash; Ascender, NeXtage</li>
-          <li class="is-note">Uses port 10600. LivePremier and Aquilon support is merged and ships in the next release.</li>
+          <li>LivePremier &mdash; Aquilon</li>
+          <li class="is-note">Livecore uses port 10600. LivePremier and Aquilon are a separate platform and their own source type: give it the same address and port as the Web RCS, on firmware 6.1.60 or later.</li>
         </ul>
       </div>
 
@@ -692,6 +693,14 @@
         <ul>
           <li>Contribution Tally Protocol</li>
           <li class="is-note">The older GV protocol, over TCP or UDP.</li>
+        </ul>
+      </div>
+
+      <div class="system reveal">
+        <h3>Pixelhue <span>1 type</span></h3>
+        <ul>
+          <li>Q8</li>
+          <li class="is-note">The Q8 has no tally protocol of its own, so tally is read from its layers: an input is live when it is on a layer of a screen's program scene. Name the screens to follow, or leave it blank for all of them.</li>
         </ul>
       </div>
 
