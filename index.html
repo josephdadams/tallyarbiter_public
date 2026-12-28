@@ -330,7 +330,7 @@
         </g>
         <g>
           <rect class="f-box" x="8" y="340" width="212" height="72" rx="10" stroke-dasharray="5 5"/>
-          <text class="f-label" x="28" y="368" font-size="15">&hellip;and 23 more</text>
+          <text class="f-label" x="28" y="368" font-size="15">&hellip;and 25 more</text>
           <text class="f-sub"   x="28" y="390" font-size="12.5">Unlimited sources, mixed freely</text>
         </g>
 
@@ -602,7 +602,7 @@
 
     <header class="section-head">
       <span class="eyebrow">Supported gear</span>
-      <h2>Twenty-six source types, and counting</h2>
+      <h2>Twenty-eight source types, and counting</h2>
       <p>
         If your switcher speaks TSL UMD 3.1 or 5.0, it already works &mdash; even if
         it isn't named here. New source types arrive regularly, often because
@@ -689,10 +689,21 @@
       </div>
 
       <div class="system reveal">
-        <h3>Grass Valley <span>1 type</span></h3>
+        <h3>Grass Valley <span>2 types</span></h3>
         <ul>
+          <li>K-Frame Ethernet Tally &mdash; experimental</li>
           <li>Contribution Tally Protocol</li>
-          <li class="is-note">The older GV protocol, over TCP or UDP.</li>
+          <li class="is-note">K-Frame uses port 2012 and is not yet confirmed on a real frame, so check every camera and key before relying on it. Contribution Tally is the older GV protocol, over TCP or UDP.</li>
+        </ul>
+      </div>
+
+      <div class="system reveal">
+        <h3>Sony <span>1 type</span></h3>
+        <ul>
+          <li>XVS-9000, 8000, 7000, 6000 &mdash; experimental</li>
+          <li>XVS-G1 &mdash; experimental</li>
+          <li>MLS-X1 &mdash; experimental</li>
+          <li class="is-note">Serial Tally over TCP, usually port 10010. Not yet tested against a real switcher, which most likely needs Sony's Serial Tally license.</li>
         </ul>
       </div>
 
